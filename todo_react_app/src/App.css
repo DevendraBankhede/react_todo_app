@@ -1,0 +1,156 @@
+main {
+  max-width: 620px;
+  width: 92%;
+  margin: 4rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+main h1 {
+  order: 1;
+  font-size: 1.45rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: #111111;
+  text-align: center;
+  margin-bottom: 1.4rem;
+}
+
+/* Navbar */
+main nav {
+  order: 2;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #cfcfcf;
+}
+
+main nav a {
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #b8b8b8;
+  padding-bottom: 0.45rem;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+main nav a:hover {
+  color: #444444;
+}
+
+main nav a.active {
+  color: #111111;
+  border-bottom-color: #68b984;
+}
+
+/* Add Todo Form */
+main form {
+  order: 3;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  margin: 2.2rem 0 2.4rem;
+}
+
+main form input[type='text'] {
+  flex: 1;
+  height: 42px;
+  padding: 0 0.9rem;
+  font-size: 1rem;
+  color: #222222;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+main form input[type='text']:focus {
+  border-color: #68b984;
+}
+
+main form button[type='submit'] {
+  height: 42px;
+  min-width: 105px;
+  padding: 0 1.8rem;
+  background-color: #64b87f;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+main form button[type='submit']:empty::before {
+  content: 'Add';
+}
+
+main form button[type='submit']:hover {
+  background-color: #55a66f;
+}
+
+/* Todo List */
+.main-task {
+  order: 4;
+  width: 90%;
+  list-style: none;
+}
+
+.main-task li {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr 1fr;
+  align-items: center;
+  min-height: 3.7rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid #d4d4d4;
+}
+
+.main-task li:first-child {
+  border-top: 1px solid #d4d4d4;
+}
+
+.main-task li input[type='checkbox'] {
+  justify-self: center;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #0075ff;
+}
+
+.main-task li label {
+  justify-self: start;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #222222;
+  cursor: pointer;
+  word-break: break-word;
+}
+
+.main-task li input[type='checkbox']:checked + label {
+  color: #d14d72;
+  text-decoration: line-through;
+}
+
+.main-task li button {
+  justify-self: center;
+  padding: 0.5rem 1.35rem;
+  background-color: #d94a70;
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.main-task li button:hover {
+  background-color: #c2395d;
+}
